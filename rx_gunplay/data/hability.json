@@ -1,0 +1,28 @@
+{
+    "metadata": {
+        "resource": "rx_gunplay",
+        "updatedAt": 1797963520,
+        "characterCount": 1
+    },
+    "characters": [
+        {
+            "timestamps": {
+                "updatedAt": 1797963520,
+                "createdAt": 1781035991
+            },
+            "identifier": "char1:2d1e3bc3f285cc47ba200a706e32fccd1e4b2b8d",
+            "progress": {
+                "revision": 136,
+                "playtimeSeconds": 126711
+            },
+            "slot": 1,
+            "skills": {
+                "stress": 100.0,
+                "handling": 100.0,
+                "recoil": 100.0,
+                "reload": 100.0
+            }
+        }
+    ],
+    "schemaVersion": 2
+}
